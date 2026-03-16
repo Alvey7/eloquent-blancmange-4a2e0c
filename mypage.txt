@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Personal Page</title>
+<a name="home">
+</head>
+<body bgcolor= "Gray" alink= "blue" vlink="red" link=""black>
+<hr width = 50% color = "black" size = 5 ><b> <center> <font size=10>My Personal Page</font></center></b>
+<center><img src="mee.jpg" width=100 height=100></center><hr size = 5 color = "black"> 
+<center>
+<font size = 11>
+
+<a href= "#profile">Profile</a>&nbsp;&nbsp
+<a href= "#schedule">Schedule</a>&nbsp;&nbsp
+<a href= "#favorites">Favorites</a>&nbsp;&nbsp
+<a href= "#gallery">Gallery</a>&nbsp;&nbsp
+<a href= "#feedback">Feedback</a>
+</font>
+</center>
+
+
+<font size=30><center><br>
+<br><br>
+<br>
+	This page will redirect you to the different contrents
+	as part of classroom activity in Human Computer Interaction(HCI)
+	class under Mrs. Mia Lyn B. Bungay this 2<sup>nd</sup> Term AY 2025-2026.</font>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+</center>
+
+<hr color = "black">
+<font size=20><center>Design and Created on March 10 2026</center></font>
+<hr color = "black">
+
+<a name="profile">
+<font size = 14>
+<hr width = 50% color = "black" size = 5 ><b> <center> <font size=10>Profile</font></center></b>
+<center><img src=https://scontent.fmnl14-2.fna.fbcdn.net/v/t39.30808-1/461806734_952143020007569_7505864757095274030_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=101&ccb=1-7&_nc_sid=e99d92&_nc_ohc=Y1BuyRptKj4Q7kNvwGJ3Jcg&_nc_oc=AdmA1ak1Mh9yTHbnyWjd9uha7L9MwjHJI4t5ZTK54HcDw4vRuPqjo-PP7FYPRrxeHlg&_nc_zt=24&_nc_ht=scontent.fmnl14-2.fna&_nc_gid=HO5QGze39jhjZYSCRsWcsQ&_nc_ss=8&oh=00_AfzJXUFx1PSjcRc1jMVJaWEmluwhrVJdKPKv22i1zWWNUg&oe=69B57B6B width=100 height=100></center>
+<hr size = 5 color = "black"> 
+<pre> <center>
+	
+	Name: Earl Owen Dela Cruz
+	Address: Bocaue Bulacan
+	Email: earlowen@gmail.com
+	Mobile#: 0961-000-9350
+	<br>
+</center></pre>
+</font>
+<font size = 10>
+<hr color = "black">
+<center>Design and Created on March 10 2026</center>
+<hr color = "black">
+<center><a href="#home">back to top</a></center>
+</font>
+
+<br><br>
+<br><br>
+
+
+<a name= "schedule">
+<font size = 10>
+<hr width = 50% color = "black" size = 5 >
+<b> <center> <font size=10>Schedule</font></center></b>
+<center><img src=https://scontent.fmnl14-2.fna.fbcdn.net/v/t39.30808-1/461806734_952143020007569_7505864757095274030_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=101&ccb=1-7&_nc_sid=e99d92&_nc_ohc=Y1BuyRptKj4Q7kNvwGJ3Jcg&_nc_oc=AdmA1ak1Mh9yTHbnyWjd9uha7L9MwjHJI4t5ZTK54HcDw4vRuPqjo-PP7FYPRrxeHlg&_nc_zt=24&_nc_ht=scontent.fmnl14-2.fna&_nc_gid=HO5QGze39jhjZYSCRsWcsQ&_nc_ss=8&oh=00_AfzJXUFx1PSjcRc1jMVJaWEmluwhrVJdKPKv22i1zWWNUg&oe=69B57B6B width=100 height=100></center><hr size = 5 color = "black"> 
+
+
+<table border = 5 style="width:100%">
+<tr>
+	<th>Subject</th>
+	<th>Time</th>
+	<th>Day</th>
+	<th>Room</th>
+	<th>Faculty</th>
+</tr>
+
+<tr>
+	<td> HCI 321 </td>
+	<td> 1:00 - 4:00 </td>
+	<td> Tuesday </td>
+	<td> Nexus</td>
+	<td> Mrs. Mia Lyn B. Bungay </td>
+
+</tr>
+
+<tr>
+	<td> AIA 323 </td>
+	<td> 3:00 - 5:00 </td>
+	<td> Wednesday </td>
+	<td> Bldg B 203 </td>
+	<td> Mr. Petpaul Ocampo </td>
+
+</tr>
+
+<tr>
+	<td> CPR1 323 </td>
+	<td> 5:00 - 8:00 </td>
+	<td> Wednesday </td>
+	<td> CCSm Office </td>
+	<td> Mrs. Herliza Estrada </td>
+
+</tr>
+
+<tr>
+	<td> FRE 413 </td>
+	<td> 5:00 - 7:00 </td>
+	<td> Thursday </td>
+	<td> Sandbox</td>
+	<td> Mr. Edgar Feliciano </td>
+
+</tr>
+
+<tr>
+	<td> PRO 413 </td>
+	<td> 1:00 - 4:00 </td>
+	<td> Friday </td>
+	<td> Nexus</td>
+	<td> Mr. Sam Espino III </td>
+
+</tr>
+
+<tr>
+	<td> PRO 323 </td>
+	<td> 4:00 - 7:00 </td>
+	<td> Friday </td>
+	<td> Nexus</td>
+	<td> Mr. Sam Espino III </td>
+
+</tr>
+</table>
+
+<hr color = "black">
+<center>Design and Created on March 10 2026</center>
+<hr color = "black">
+<center><a href="#home">back to top</a></center>
+<br><br>
+</font>
+
+
+<a name= "favorites">
+<font size = 15>
+<hr width = 50% color = "black" size = 5 ><b> <center> <font size=10>Favorites</font></center></b>
+<center><img src=https://scontent.fmnl14-2.fna.fbcdn.net/v/t39.30808-1/461806734_952143020007569_7505864757095274030_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=101&ccb=1-7&_nc_sid=e99d92&_nc_ohc=Y1BuyRptKj4Q7kNvwGJ3Jcg&_nc_oc=AdmA1ak1Mh9yTHbnyWjd9uha7L9MwjHJI4t5ZTK54HcDw4vRuPqjo-PP7FYPRrxeHlg&_nc_zt=24&_nc_ht=scontent.fmnl14-2.fna&_nc_gid=HO5QGze39jhjZYSCRsWcsQ&_nc_ss=8&oh=00_AfzJXUFx1PSjcRc1jMVJaWEmluwhrVJdKPKv22i1zWWNUg&oe=69B57B6B width=100 height=100></center>
+<hr size = 5 color = "black"> 
+
+	<table border = 5 style="width:100%">
+	<center>
+<tr>
+	<th>Websites</th>
+	<th>Anime</th>
+	<th>Games</th>
+</tr>
+
+<tr>
+	<td><a href="https://asuracomic.net/">Asura Scan</a></td>
+	<td><a href="https://tensura.fandom.com/wiki/Home">Tensei Shitara Slime Datta Ken</a></td>
+	<td><a href="https://www.mobilelegends.com/">Mobile Legends Bang Bang</a></td>
+
+</tr>
+
+<tr>
+	<td><a href="https://gogoanime.by/">GogoAnime</a></td>
+	<td><a href="https://darling-in-the-franxx.fandom.com/wiki/DARLING_in_the_FRANXX_Wiki">Darling in the Franxx</a></td>
+	<td><a href="https://apps.apple.com/sg/app/call-of-duty-mobile-garena/id1465688043">Call of Duty</a></td>
+
+</tr>
+
+<tr>
+	<td><a href="https://www.webnovel.com/">WebNovel</a></td>
+	<td><a href="https://myanimelist.net/anime/11759/Accel_World">Accel World</a></td>
+	<td><a href="https://www.roblox.com/home">Roblox</a></td>
+<br>
+</tr>
+</table>
+<br><br>
+
+
+<hr color = "black">
+<center>Design and Created on March 10 2026</center>
+<hr color = "black">
+<center><a href="#home">back to top</a></center>
+
+<br><br>
+<br><br>
+<br>
+
+
+</font>
+
+
+<a name= "gallery">
+<font size = 15>
+<hr width = 50% color = "black" size = 5 ><b> <center> <font size=10>Gallery</font></center></b>
+<center><img src=https://scontent.fmnl14-2.fna.fbcdn.net/v/t39.30808-1/461806734_952143020007569_7505864757095274030_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=101&ccb=1-7&_nc_sid=e99d92&_nc_ohc=Y1BuyRptKj4Q7kNvwGJ3Jcg&_nc_oc=AdmA1ak1Mh9yTHbnyWjd9uha7L9MwjHJI4t5ZTK54HcDw4vRuPqjo-PP7FYPRrxeHlg&_nc_zt=24&_nc_ht=scontent.fmnl14-2.fna&_nc_gid=HO5QGze39jhjZYSCRsWcsQ&_nc_ss=8&oh=00_AfzJXUFx1PSjcRc1jMVJaWEmluwhrVJdKPKv22i1zWWNUg&oe=69B57B6B width=100 height=100></center>
+<hr size = 5 color = "black"> 
+</font>
+<center>
+<font size= 5>
+<table>
+<tr valign="top">
+	<td align="center" width=150>
+	<b>Younger Me</b>
+	<img src=https://scontent.fmnl14-1.fna.fbcdn.net/v/t1.6435-9/79089346_3146078832087056_1007087436259393536_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=b895b5&_nc_eui2=AeEDlHd6n487zkGQt9Do4gMeDgXiZ8nb1uUOBeJnydvW5WFD14YOCtDA4GIS1tGQagZtxx5Dp1amObEIH9_WF21F&_nc_ohc=3kp_UiUo6iEQ7kNvwF6HBgw&_nc_oc=AdmG6NtMDPbhVPpiRfcxoROtD7m-F5GO2tkBQbRz-cqk7h2-3Wv0oQ3bzTl3uPhyT_c&_nc_zt=23&_nc_ht=scontent.fmnl14-1.fna&_nc_gid=IvMHelcjkNabOjU2uirjgA&_nc_ss=8&oh=00_AfwKr0Wxj1Vo5SBiKuYLsCJsaAusS_gyc267t1QaiBpePQ&oe=69D71CA6 width=100 height=100>
+	<img src=https://scontent.fmnl14-1.fna.fbcdn.net/v/t39.30808-6/514349873_24716418591293102_1248438668180600876_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=b895b5&_nc_eui2=AeGjo3KOhG6-7VNbb09R6u3s0YLSO494YsnRgtI7j3hiyW8FTGDcK19_vJ2LFEIu-CgBgA6dzHJMSguZIZoct3gn&_nc_ohc=db6ODpefDxIQ7kNvwGt_yAE&_nc_oc=Adn9XsTN1Aynput1sasBq7uQWRF8F0MqPg0jI4ybdKAWveH30Mi2_zIqhDbYwf37y-Y&_nc_zt=23&_nc_ht=scontent.fmnl14-1.fna&_nc_gid=kJZL5HKai7YM6faoxCTvUg&_nc_ss=8&oh=00_Afz1Ee5_0zvLmV0ogNriFnoE3eZxYzypxfpD79XRcYk9Eg&oe=69B57E09 width=100 height=100>
+	<img src=https://scontent.fmnl14-1.fna.fbcdn.net/v/t39.30808-6/515542447_24714655241469437_4222975398852676781_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=b895b5&_nc_eui2=AeExcF7TUTjagi7-wqMrxQAsSZbyzeQ3myhJlvLN5DebKFG4eCpdr7DPcD-D_hJkfhgqfQgK4gL-1sOlED83bdla&_nc_ohc=GQsfdu5ovR4Q7kNvwFA-GtO&_nc_oc=AdlcVQzHwOgffosQnsXxIboYcWBlb3LnMT0UePEfCDyrDPd_Z8RJpmvOoASr3kBlAYw&_nc_zt=23&_nc_ht=scontent.fmnl14-1.fna&_nc_gid=xsSA584p102zrxjwKZfXDw&_nc_ss=8&oh=00_AfziJ7nqMoJwKtzFXLYUqnQuvPDfYYSTNN8nwYWDmppobg&oe=69B59425 width=100 height=100>
+	<img src=https://scontent.fmnl14-1.fna.fbcdn.net/v/t39.30808-6/511169207_24632766479658314_7940328450537553961_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=b895b5&_nc_eui2=AeEgP1trBGu4elxXneeFBHVM0f4S3IRI2e7R_hLchEjZ7ojd-vKiT_95_1q52ZyE2C0iEXObq52YLCu96Dv8zcIJ&_nc_ohc=lZ4FWqdFVgkQ7kNvwG5Zx00&_nc_oc=AdmRCN4jte9pPkNz3uW0iU3tbsw_vfGnytd7lxRhph4DoFgtKhaiyYPtTgbs5vgEt7w&_nc_zt=23&_nc_ht=scontent.fmnl14-1.fna&_nc_gid=-PN8HdGLqbd4EmgPqcuL8w&_nc_ss=8&oh=00_AfyOZMxJTnBtxzeW-XPE_5z7TGBSjqbFvp_MnBCo7SiyWQ&oe=69B5ABB1 width=100 height=100>
+	<img src=https://scontent.fmnl14-1.fna.fbcdn.net/v/t39.30808-6/513240270_24669734232628205_7719445679734627720_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=b895b5&_nc_eui2=AeHCvs3peTTeSS1xdhb9C-6VM-dcQQtvrtEz51xBC2-u0ZCCZKksMQ4CoDp8KLVpv5f5CpomdtGSoTpXZKDOJ9Q4&_nc_ohc=UTqtRetefskQ7kNvwHCDgba&_nc_oc=AdlqK57-IQtctzvE7Nu2CzNaqVnB5qXwylTaODGstWV5ppnNAKXpAJwhV48NZ4XVgM4&_nc_zt=23&_nc_ht=scontent.fmnl14-1.fna&_nc_gid=pS2S1Bo_vZ594RWmTU29zQ&_nc_ss=8&oh=00_AfxlwEcmE58UYBTYldKXfP7deWU9WN6Ghnf0KrfJfSAUUA&oe=69B57D02 width=100 height=100>
+	</td>
+	
+	<td align="center" width=150>
+	<b>With Family</b>
+	<img src=https://scontent.fmnl14-2.fna.fbcdn.net/v/t1.6435-9/78607735_3092061800822093_3906545065228500992_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=b895b5&_nc_eui2=AeFQR3U2VvihP5CDpyZJ2u9cD84wtXE3XygPzjC1cTdfKLFSW7gZoSXWnj84Ew_lLwxhu-VM34Jp-_pDSMPo77pH&_nc_ohc=VEzwvqBqPloQ7kNvwGp5JPM&_nc_oc=Adl86XTQwjdhhYTgUVG9dLcg2QD6U_wLEUQiOm0gqirAzmNOpd9IuoFH-gByO2I5wi0&_nc_zt=23&_nc_ht=scontent.fmnl14-2.fna&_nc_gid=h-0BznT82CZOZKb73gC-qA&_nc_ss=8&oh=00_AfxL3GF_1Ms6oCkLglBJF7Pk5u8kT1hyzniHSui-LBJm3Q&oe=69D74A80 width=100 height=100>
+	<img src=https://scontent.fmnl14-2.fna.fbcdn.net/v/t39.30808-6/514402920_24714141734854121_6723212461067561396_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=b895b5&_nc_eui2=AeFkod1rOL2NWk0vlRem2Yxf24x2GZqVI1nbjHYZmpUjWXU3oNlnwJKATyQZwafFaeKc2ZYdhphD6WewGihw2u2a&_nc_ohc=nNt5ns27FvIQ7kNvwG16WeZ&_nc_oc=Adm9JyoZf7fbTQzcM6qhcriqXQ7HvjZ4w6ygF9_ic7pobzawo75DS0QEEY5jc-guuWA&_nc_zt=23&_nc_ht=scontent.fmnl14-2.fna&_nc_gid=s2XV1N0EglgBKesWxvIXSQ&_nc_ss=8&oh=00_AfxuPK5BSq8PZ9uQ75QlmAhCZhsCj55z9Xpjsw3S7mHk2A&oe=69B57CFE width=100 height=100>
+	<img src=https://scontent.fmnl14-1.fna.fbcdn.net/v/t39.30808-6/513319557_24665353726399589_7961276852358987880_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=b895b5&_nc_eui2=AeEzYCqPAE16d2H8WWYZKl7JpyyyV1-WJPunLLJXX5Yk-2x6ohgW3mN04Wc4vnPEcje0EhExRHwhKykLam6t9QNw&_nc_ohc=4POcXSGaFiYQ7kNvwEKHHWE&_nc_oc=AdmsmeDK2Vc2JWIGb57q7YHQ6ckz0VnYePohTZ4aNoiGcaznyBhdlL5oMT_Y2YJLXxI&_nc_zt=23&_nc_ht=scontent.fmnl14-1.fna&_nc_gid=Rkw0nlmTNGjzdJ2ypbW-xQ&_nc_ss=8&oh=00_AfxBXq3RqjXgviWHTBv5Tq7f8Fsp4QAMBwmm9237b0ZNlw&oe=69B594CB width=100 height=100>
+	<img src=https://scontent.fmnl14-2.fna.fbcdn.net/v/t1.6435-9/81557770_3187549747939964_6217473878361374720_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=2a1932&_nc_eui2=AeE-F8DNZfysVrILuIDSpB3lgmCsNum4jPuCYKw26biM-y_ERvsL0DHBFGcG3a5i72cwhTrwuMc8bwAABR_cMJPq&_nc_ohc=FtSjrk4vpfUQ7kNvwGJKvyT&_nc_oc=Adnp4NLMqM0ieBoeTrZNknfyVvoapD8jiJeOJEvKToCuQCd-RdAQVwm71FjU7BLLm3Y&_nc_zt=23&_nc_ht=scontent.fmnl14-2.fna&_nc_gid=kNS8xbSbCLwnhLsFHNYDkA&_nc_ss=8&oh=00_AfyTMryzRqK3pmIpGnAPHw2NB03HdBXhTnsEUMOvf0gLbA&oe=69D724DC width=100 height=100>
+	<img src=https://scontent.fmnl14-1.fna.fbcdn.net/v/t39.30808-6/514645432_24723985360536425_8556829243719918_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=b895b5&_nc_eui2=AeFg1LkfR6U0sHCQAj6v74DdGoQu7Zpc-54ahC7tmlz7niv-nDi16SlNwNtEF-Bg3kLwcMZwsQsW5YC_6mdZYWj2&_nc_ohc=uOyGOIB2iIkQ7kNvwESWPo4&_nc_oc=AdmDxtwnBftOodUgWScTBMJeNEliewPQ4GPSZ7Z3pbAWqIkowkvZM-Jh_14Cw_vx1UU&_nc_zt=23&_nc_ht=scontent.fmnl14-1.fna&_nc_gid=voELL1kKJKnnBiZw5NbvZA&_nc_ss=8&oh=00_Afwj9cX_TLhHiSzfpDw2WPrZd4UNL6bSyRVgXBo9LDbs0A&oe=69B57D7B width=100 height=100>
+	</td>
+	
+	<td align="center" width=150>
+	<b>Friends</b>
+	<img src=https://scontent.fmnl14-2.fna.fbcdn.net/v/t39.30808-1/588636186_4210877559182850_6351738278802479540_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeHghnvBkzob3s8GPpAGa9AiHaOSL2ZPiqodo5IvZk-Kqiq-xmL2jPBJT2B_IiL4mIM-wDyf7TFNu-WdgVc0GUnR&_nc_ohc=_kIhHrs47VoQ7kNvwFVg_99&_nc_oc=AdlIijZnSD6PdiToqYkGnmuO754i7tiJ-_KRd5s7zyboiCjpT6Z4RdbUzxKzvBytfwk&_nc_zt=24&_nc_ht=scontent.fmnl14-2.fna&_nc_gid=DIf90RW4hPZjckQvrEpevQ&_nc_ss=8&oh=00_AfxuNXagV7ZFHih3hj3N958NHZi0fEntwtLMNYCbcdH2Gw&oe=69B5B07F width=100 height=100>
+	<img src=https://scontent.fmnl14-1.fna.fbcdn.net/v/t39.30808-1/604670997_1615625859799802_4001136296886852454_n.jpg?stp=cp6_dst-jpg_s200x200_tt6&_nc_cat=107&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeFirV7g_Rsww65MohwVHA0VUWV3RPDStkhRZXdE8NK2SEyOFc1YF67UGELPdPtxBfM7Wq32g5OOxZeH_lZZfC9R&_nc_ohc=TKZIYiUtBhIQ7kNvwEabWSS&_nc_oc=AdkGRhLlMi3irnGKqidbJt3yf95b1GeDvtS0mjScAgLRWWhFM8XtGgoOh08wVOIVI3Q&_nc_zt=24&_nc_ht=scontent.fmnl14-1.fna&_nc_gid=U6eQgh_epSNqKBpLIbfmzw&_nc_ss=8&oh=00_Afy-jmtHx-io9UKCABf4j9AgsfTYS8GCilf2wjdtRbwbig&oe=69B58F20 width=100 height=100>
+	<img src=https://scontent.fmnl14-2.fna.fbcdn.net/v/t39.30808-1/637354877_3514337768717856_5202523865688948147_n.jpg?stp=cp6_dst-jpg_s200x200_tt6&_nc_cat=108&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeE6-pf--Y-L-CHdLZBzlyXPhluF-cRjXA6GW4X5xGNcDsgJ9HMo9xW4JQE4kk3J-WAsxXHKXqyRQrEOLaDUO8Gd&_nc_ohc=6BaowDIH1PUQ7kNvwG8GacT&_nc_oc=AdkKVMAiKVRNavTdbmZC-zW2YjM4FGkuQZvw32LfD--9LkHEk2DeDW4KcZdGPlssm3Q&_nc_zt=24&_nc_ht=scontent.fmnl14-2.fna&_nc_gid=bRlFFddWy1vmSG0a_49e0w&_nc_ss=8&oh=00_AfwcraUXT56imsOKFxxFGnmJQeV0bGRdZzDZWM2L37Wgiw&oe=69B5849F width=100 height=100>
+	<img src=https://scontent.fmnl14-2.fna.fbcdn.net/v/t39.30808-1/463881707_3155457844618706_8695183155997894386_n.jpg?stp=cp6_dst-jpg_s200x200_tt6&_nc_cat=104&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeEkNajGStPn2mo4FfMp4pTShI1dlkPMynOEjV2WQ8zKc7MPr1QMBhIRHlZlxyD26Erv2-GU364g-_j3Y4WI_MMS&_nc_ohc=w0KRqni0vjoQ7kNvwE2BxGO&_nc_oc=Adnc7BjLjLHYcm9UaTxHGG9t24KWE9nx1Lt7wu05pU58gLiyDbnWkzNDVpM6stjwcxQ&_nc_zt=24&_nc_ht=scontent.fmnl14-2.fna&_nc_gid=97HeSfB72Ui406q_d1vAgg&_nc_ss=8&oh=00_AfwENdVkOfPnSe-iqs5zdpzhOrYAI_l2Wa1w-M6gXy3XUw&oe=69B5A976 width=100 height=100>
+	<img src=https://scontent.fmnl14-2.fna.fbcdn.net/v/t39.30808-1/621804058_1413809427090843_203511252933497875_n.jpg?stp=cp6_dst-jpg_s200x200_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeHpROzRnVnfe-zh_OxKTENsinH2OPVwnoOKcfY49XCeg9WlFIlbsGt9J0CKVRY7k6s7U7PfC16Zy1lVFdbX1r3C&_nc_ohc=yITh6f3tcLIQ7kNvwFcVUoG&_nc_oc=AdlN-KcRoGya8k2bUC7hgX_kpTEDfB3egv3VBt0EiIRxTuvTkoepdfe5RrKT8bFYQpw&_nc_zt=24&_nc_ht=scontent.fmnl14-2.fna&_nc_gid=iGmD3YEyq3Bg9X7HpMBdSA&_nc_ss=8&oh=00_AfyT0skTKPsCsfyhqD5Z3cpH34-4KfGxgLuuMZs1FjIY8w&oe=69B5B44C width=100 height=100>
+	</td>
+	
+	
+</tr>
+	</table></center>
+<hr color = "black">
+<center>Design and Created on March 10 2026</center>
+<hr color = "black">
+<center><a href="#home">back to top</a></center>
+</font>
+<br><br>
+<br><br>
+<br><br>
+
+<a name= "feedback">
+<font size = 15>
+<hr width = 50% color = "black" size = 5 ><b> <center> <font size=10>FeedBack</font></center></b>
+<center><img src=https://scontent.fmnl14-2.fna.fbcdn.net/v/t39.30808-1/461806734_952143020007569_7505864757095274030_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=101&ccb=1-7&_nc_sid=e99d92&_nc_ohc=Y1BuyRptKj4Q7kNvwGJ3Jcg&_nc_oc=AdmA1ak1Mh9yTHbnyWjd9uha7L9MwjHJI4t5ZTK54HcDw4vRuPqjo-PP7FYPRrxeHlg&_nc_zt=24&_nc_ht=scontent.fmnl14-2.fna&_nc_gid=HO5QGze39jhjZYSCRsWcsQ&_nc_ss=8&oh=00_AfzJXUFx1PSjcRc1jMVJaWEmluwhrVJdKPKv22i1zWWNUg&oe=69B57B6B width=100 height=100></center>
+<hr size = 5 color = "black"> 
+<br>
+
+<center>
+
+<form><font size= 20>
+	Firstname : <input type="text"><br>
+	Lastname : <input type="text"><br>
+	Gender : <input type="radio" Name="Gender" value="male">Male&nbsp <input type="radio" Name="Gender" value="female">Female<br>
+	Respondent : <input type="radio" Name="Respondent" value="student"> Student &nbsp <input type="radio" Name="Respondent" value="faculty">Faculty<br>
+	<input type="Submit" value="Submit">&nbsp;&nbsp<input type="reset" value= "Reset">
+</font>
+</form>
+</center>
+<br><br>
+<hr color = "black">
+<center>Design and Created on March 10 2026</center>
+<hr color = "black">
+<center><a href="#home">back to top</a></center>
+</font>
+</body>
+</html>
